@@ -1,0 +1,84 @@
+# All effects are temporary and undone when they end. No real bans, kicks, damage, or item loss.
+# Room trolls build a sealed scene in empty sky above the target and remove it afterwards.
+trolls:
+  cooldown-seconds: 8
+  default-duration-seconds: 10
+  time-out-duration-seconds: 30
+  # Per-effect lengths in seconds. Effects not listed use default-duration-seconds.
+  durations:
+    the-backrooms: 30
+    infinite-hallway: 30
+    the-trial: 26
+    jail-cell: 20
+    void-experience: 20
+    the-execution: 15
+    the-watcher: 30
+    herobrine-stalking: 30
+    fake-herobrine: 25
+    fake-captcha: 30
+    fake-ban-countdown: 13
+    fake-world-reset: 15
+    fake-console: 12
+    fake-diamond: 20
+    chicken-army: 15
+    mob-target: 15
+  exempt-permission: nex.troll.exempt
+  log-history: true
+  history-file: troll-history.log
+  # Trolls disabled here are omitted from menus/random selection.
+  enabled:
+    fake-op: true
+    fake-ban: true
+    fake-disconnect: true
+    reverse-controls: true
+    random-sounds: true
+    fake-diamond: true
+    chicken-army: true
+    tiny-player: true
+    giant-player: true
+    fake-herobrine: true
+    creeper-surprise: true
+    fake-death: true
+    confusion: true
+    slippery-feet: true
+    random-teleport: true
+    fake-achievement: true
+    invisible-friend: true
+    villager-language: true
+    fake-lightning: true
+    party-mode: true
+    lag-simulator: true
+    fake-anticheat: true
+    phantom-blocks: true
+    fake-staff-watch: true
+    inventory-shuffle: true
+    mining-fatigue: true
+    fake-coordinates: true
+    random-mob-sounds: true
+    floating: true
+    jail-cell: true
+    fake-warnings: true
+    screen-shake: true
+    fake-captcha: true
+    slow-motion: true
+    fake-inventory-full: true
+    ghost-blocks: true
+    fake-ban-countdown: true
+    mob-target: true
+    suspicious-player: true
+    fake-console: true
+    the-backrooms: true
+    infinite-hallway: true
+    the-watcher: true
+    void-experience: true
+    the-trial: true
+    herobrine-stalking: true
+    the-matrix: true
+    time-out: true
+    fake-world-reset: true
+    the-execution: true
+ghost:
+  fake-leave-join-messages: true
+  phase-through-doors: true
+  silent-chest-open: true
+  hide-particles: true

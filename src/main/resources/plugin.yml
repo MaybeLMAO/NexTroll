@@ -1,0 +1,48 @@
+name: NexTroll
+version: 1.0.0
+main: dev.nex.troll.NexTrollPlugin
+api-version: '1.21.11'
+author: Nex
+description: Reversible, cosmetic troll effects and ghost mode.
+commands:
+  troll:
+    description: Open the troll menu or manage cosmetic trolls.
+    usage: /troll [player <name> <troll> [duration]|random <name> [duration]|list|stop <name>]
+    permission: nex.troll
+  undotroll:
+    description: Stop the most recent troll started by you.
+    usage: /undotroll
+    permission: nex.troll
+  ghost:
+    description: Toggle ghost mode.
+    usage: /ghost
+    permission: nexghost.use
+  pickupoff:
+    description: Toggle item pickup while in ghost mode.
+    usage: /pickupoff
+    permission: nexghost.use
+permissions:
+  nex.troll:
+    description: Use troll menus and commands.
+    default: op
+  nex.troll.moderation:
+    description: Use moderation-category cosmetic effects.
+    default: op
+  nex.troll.extreme:
+    description: Use extreme-category cosmetic effects.
+    default: op
+  nex.troll.exempt:
+    description: Exempt this player from being trolled.
+    default: op
+  nex.troll.notify:
+    description: See staff notices when someone applies a troll.
+    default: op
+  nextrolls.dev:
+    description: Test trolls on yourself, even while exempt. Does not bypass other players' exemption.
+    default: op
+  nexghost.use:
+    description: Toggle ghost mode.
+    default: op
+  nex.ghostshow:
+    description: See players in ghost mode.
+    default: op

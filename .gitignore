@@ -1,0 +1,12 @@
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.github/modernize/
+
+# OS files
+.DS_Store
+Thumbs.db
